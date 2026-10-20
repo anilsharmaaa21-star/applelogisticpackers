@@ -2,7 +2,7 @@ import { GEO } from '@/content/locations/geo';
 import type { CreditedPhoto, LocationContent } from '@/content/locations/types';
 import { locationJsonLd } from '@/lib/schema';
 import { pageMetadata, type Crumb } from '@/lib/seo';
-import { LOCATIONS, NAV, OFFICES, SERVICES } from '@/lib/site';
+import { LOCATIONS, NAV, OFFICES, SERVICES, liveLinks } from '@/lib/site';
 import { whatsappUrl } from '@/lib/whatsapp';
 import { AppLink } from '../AppLink';
 import { CtaBand } from '../CtaBand';
@@ -368,6 +368,7 @@ function Routes({ c }: { c: LocationContent }) {
 
 function Nearby({ c }: { c: LocationContent }) {
   const geo = GEO.locations[c.path as GeoKey];
+  const guides = liveLinks(c.guides);
   const near = Object.entries(geo.kmToLocation)
     .sort((a, b) => a[1] - b[1])
     .slice(0, 8)
@@ -396,11 +397,11 @@ function Nearby({ c }: { c: LocationContent }) {
             </li>
           ))}
         </ul>
-        {c.guides.length > 0 && (
+        {guides.length > 0 && (
           <div className="guides-box">
             <h3>Guides for moving in and around {c.name}</h3>
             <ul className="guides">
-              {c.guides.map((g) => (
+              {guides.map((g) => (
                 <li key={g.href}>
                   <AppLink href={g.href}>
                     {g.label}

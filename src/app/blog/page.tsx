@@ -9,7 +9,7 @@ import { SectionHead } from '@/components/PageParts';
 import { BLOG_DESCRIPTION, BLOG_FEED, BLOG_POSTS, BLOG_TITLE, LEGACY_POSTS, blogHref } from '@/content/blog';
 import { blogJsonLd } from '@/lib/schema';
 import { pageMetadata, type Crumb } from '@/lib/seo';
-import { NAV, absoluteUrl } from '@/lib/site';
+import { LEGACY_SITE, NAV, absoluteUrl } from '@/lib/site';
 
 const PATH = NAV.blog;
 const CRUMBS: Crumb[] = [
@@ -20,7 +20,8 @@ const CRUMBS: Crumb[] = [
 export const metadata = pageMetadata({ title: BLOG_TITLE, description: BLOG_DESCRIPTION, path: PATH, feed: BLOG_FEED });
 
 export default function BlogPage() {
-  const legacy = LEGACY_POSTS.filter((l) => !BLOG_POSTS.some((p) => p.slug === l.slug));
+  // Unbuilt posts are listed only while the previous site still serves them.
+  const legacy = LEGACY_SITE ? LEGACY_POSTS.filter((l) => !BLOG_POSTS.some((p) => p.slug === l.slug)) : [];
   const allPosts = [
     ...BLOG_POSTS.map((p) => ({ url: absoluteUrl(p.path), name: p.h1 })),
     ...legacy.map((l) => ({ url: absoluteUrl(blogHref(l.slug)), name: l.title })),
@@ -79,26 +80,28 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <section className="section pt-0" aria-labelledby="more-title">
-        <div className="wrap">
-          <SectionHead
-            id="more"
-            eyebrow="All guides"
-            title="More moving guides"
-            lead="Costs, checklists and local advice for moves across the Tricity, Punjab, Haryana and Himachal Pradesh."
-          />
-          <ul className="guides guides-all">
-            {legacy.map((l) => (
-              <li key={l.slug}>
-                <AppLink href={blogHref(l.slug)}>
-                  {l.title}
-                  <Icon name="arrow-r" />
-                </AppLink>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+      {legacy.length > 0 && (
+        <section className="section pt-0" aria-labelledby="more-title">
+          <div className="wrap">
+            <SectionHead
+              id="more"
+              eyebrow="All guides"
+              title="More moving guides"
+              lead="Costs, checklists and local advice for moves across the Tricity, Punjab, Haryana and Himachal Pradesh."
+            />
+            <ul className="guides guides-all">
+              {legacy.map((l) => (
+                <li key={l.slug}>
+                  <AppLink href={blogHref(l.slug)}>
+                    {l.title}
+                    <Icon name="arrow-r" />
+                  </AppLink>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <CtaBand />
     </>

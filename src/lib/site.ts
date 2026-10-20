@@ -452,3 +452,19 @@ export const BRANCHES = [
 export const AREA_SERVED = ['Chandigarh', 'Mohali', 'Panchkula', 'Zirakpur', 'Kharar', 'Dera Bassi', 'Ambala', 'Patiala', 'Shimla'];
 
 export const absoluteUrl = (path: string) => new URL(path, SITE.url).toString();
+
+/** True when LEGACY_ORIGIN is set, so routes this app doesn't have are served from the previous site. */
+export const LEGACY_SITE = process.env.LEGACY_SITE === '1';
+
+/**
+ * Whether a link leads somewhere: external links, routes built in this app, or any
+ * route while the previous site is still served as a fallback. Without that
+ * fallback, links to unbuilt pages (mostly blog posts) would 404.
+ */
+export function isLiveHref(href: string) {
+  if (!href.startsWith('/') || LEGACY_SITE) return true;
+  return INTERNAL_PATHS.has(href.split(/[?#]/)[0] || '/');
+}
+
+/** Drops links that would 404 (see isLiveHref). */
+export const liveLinks = <T extends { href: string }>(links: T[]) => links.filter((l) => isLiveHref(l.href));

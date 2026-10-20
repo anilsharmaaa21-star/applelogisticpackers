@@ -3,7 +3,7 @@ import heroImg from '@/assets/images/packers-movers-chandigarh-hero.jpg';
 import { BLOG_POSTS } from '@/content/blog';
 import { LOCATION_PAGES } from '@/content/locations';
 import { SERVICE_PAGES } from '@/content/services';
-import { absoluteUrl, LEGAL_LINKS, LEGAL_UPDATED, LOCATIONS, NAV, SERVICES, SITE } from '@/lib/site';
+import { absoluteUrl, LEGAL_LINKS, LEGAL_UPDATED, LOCATIONS, NAV, SERVICES, SITE, WORK_PHOTOS } from '@/lib/site';
 
 /** Every image a service page shows in its hero and content blocks. */
 function serviceImages(page: (typeof SERVICE_PAGES)[number]) {
@@ -62,12 +62,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly' as const,
       priority: 0.8,
     })),
-    ...[NAV.branches, NAV.portfolio].map((path) => ({
-      url: absoluteUrl(path),
+    {
+      url: absoluteUrl(NAV.branches),
       lastModified,
-      changeFrequency: 'monthly' as const,
+      changeFrequency: 'monthly',
       priority: 0.6,
-    })),
+    },
+    {
+      url: absoluteUrl(NAV.portfolio),
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.6,
+      images: WORK_PHOTOS.map((p) => absoluteUrl(p.src)),
+    },
     {
       url: absoluteUrl(NAV.blog),
       lastModified: BLOG_POSTS[0]?.updated ?? lastModified,

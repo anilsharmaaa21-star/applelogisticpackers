@@ -1,7 +1,7 @@
 import Image, { type StaticImageData } from 'next/image';
 import type { ReactNode } from 'react';
 import type { Crumb } from '@/lib/seo';
-import { SERVICES, SITE, type MoveType } from '@/lib/site';
+import { SERVICES, SITE, liveLinks, type MoveType } from '@/lib/site';
 import { whatsappUrl } from '@/lib/whatsapp';
 import { AppLink } from './AppLink';
 import { Icon, Star } from './Icon';
@@ -154,6 +154,7 @@ export function RelatedServices({
   title?: ReactNode;
 }) {
   const others = SERVICES.filter((s) => s.slug !== current);
+  guides = liveLinks(guides);
   return (
     <section className="section pt-0" aria-labelledby="related-title">
       <div className="wrap">

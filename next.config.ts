@@ -38,6 +38,10 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   poweredByHeader: false,
 
+  // Inlined at build time so server and client agree on whether unbuilt pages
+  // (served by the fallback rewrite below) can be linked to.
+  env: { LEGACY_SITE: legacyOrigin ? '1' : '' },
+
   images: {
     formats: ['image/avif', 'image/webp'],
   },
