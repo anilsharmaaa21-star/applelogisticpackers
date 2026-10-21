@@ -25,6 +25,16 @@ const body = localFont({
   display: 'swap',
 });
 
+// Poppins is not variable: one static file per weight used by headings.
+const heading = localFont({
+  src: [
+    { path: '../fonts/poppins-latin-600.woff2', weight: '600' },
+    { path: '../fonts/poppins-latin-700.woff2', weight: '700' },
+  ],
+  variable: '--font-heading',
+  display: 'swap',
+});
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: HOME_TITLE, template: `%s | ${SITE.shortName}` },
@@ -59,7 +69,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {
   return (
-    <html lang={SITE.lang} className={`${display.variable} ${body.variable}`} data-scroll-behavior="smooth">
+    <html lang={SITE.lang} className={`${display.variable} ${body.variable} ${heading.variable}`} data-scroll-behavior="smooth">
       <body>
         <a className="skip" href="#main">
           Skip to content
