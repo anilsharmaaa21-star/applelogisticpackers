@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import heroImg from '@/assets/images/packers-movers-chandigarh-hero.jpg';
+import heroImg from '@/assets/images/packers-movers-hero.jpg';
 import { BLOG_POSTS } from '@/content/blog';
 import { LOCATION_PAGES } from '@/content/locations';
 import { SERVICE_PAGES } from '@/content/services';

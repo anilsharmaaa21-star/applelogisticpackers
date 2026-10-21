@@ -1,6 +1,9 @@
 import Image from 'next/image';
-import heroImg from '@/assets/images/packers-movers-chandigarh-hero.jpg';
+import heroImg from '@/assets/images/packers-movers-hero.jpg';
 import moversImg from '@/assets/images/movers-unloading-truck.jpg';
+import avatarMan from '@/assets/images/avatars/reviewer-man.jpg';
+import avatarWoman from '@/assets/images/avatars/reviewer-woman.jpg';
+import avatarSikhMan from '@/assets/images/avatars/reviewer-sikh-man.jpg';
 import { NAV, SITE } from '@/lib/site';
 import { whatsappUrl } from '@/lib/whatsapp';
 import { GoogleG, Icon, Star } from '../Icon';
@@ -9,17 +12,19 @@ import { AppLink } from '../AppLink';
 
 export function Hero() {
   return (
-    <section className="hero" aria-labelledby="hero-title">
+    <section className="hero hero-home" aria-labelledby="hero-title">
       <div className="hero-media">
-        <Image
-          src={heroImg}
-          alt="Mover from Apple Logistics wheeling packed cartons to a loading van during a house shifting in Chandigarh"
-          fill
-          loading="eager"
-          fetchPriority="high"
-          sizes="(min-width: 1024px) 75vw, 100vw"
-          className="hero-img"
-        />
+        <div className="hero-photo">
+          <Image
+            src={heroImg}
+            alt="Mover loading cardboard cartons into a van packed for a house shift"
+            fill
+            loading="eager"
+            fetchPriority="high"
+            sizes="(min-width: 1024px) 75vw, 100vw"
+            className="hero-img"
+          />
+        </div>
         <svg className="swoosh" viewBox="0 0 380 330" fill="none" aria-hidden="true">
           <path
             d="M-10 300C90 290 205 225 190 128 177 42 92 24 70 82 46 146 140 196 220 140 286 94 320 30 360-10"
@@ -65,6 +70,8 @@ export function Hero() {
     </section>
   );
 }
+
+const AVATARS = [avatarMan, avatarWoman, avatarSikhMan];
 
 const STAT_CHIPS = [
   { href: '/house-shifting', label: 'Household' },
@@ -152,9 +159,9 @@ export function Stats() {
             </p>
           </div>
           <div className="avatars" aria-hidden="true">
-            <span className="av1">R</span>
-            <span className="av2">N</span>
-            <span className="av3">A</span>
+            {AVATARS.map((src) => (
+              <Image key={src.src} src={src} alt="" sizes="42px" />
+            ))}
             <span className="plus">+</span>
           </div>
         </div>
