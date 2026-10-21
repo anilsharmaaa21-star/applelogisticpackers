@@ -64,7 +64,7 @@ ul{margin:0;padding:0;list-style:none}
 }
 .nav{display:none}
 .nav>ul{display:flex;gap:4px}
-.nav a,.nav button{display:flex;align-items:center;gap:6px;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:500;color:var(--ink);background:none;border:0;cursor:pointer}
+.nav a,.nav button{display:flex;align-items:center;gap:6px;white-space:nowrap;padding:10px 14px;border-radius:10px;font-size:15px;font-weight:500;color:var(--ink);background:none;border:0;cursor:pointer}
 .nav a:hover,.nav button:hover{background:var(--soft)}
 .dd{position:relative}
 .dd-menu{position:absolute;top:100%;left:-8px;min-width:260px;padding:8px;background:#fff;border-radius:16px;box-shadow:var(--shadow);border:1px solid var(--line);opacity:0;visibility:hidden;transform:translateY(6px);transition:.2s}
@@ -463,6 +463,14 @@ body{padding-bottom:calc(86px + env(safe-area-inset-bottom))}
   .fab:hover{transform:scale(1.08)}
   .fab svg{width:30px;height:30px;fill:#fff}
   .drawer{display:none!important}
+}
+/* Small laptops: compact nav so every item stays on one line beside the phone and quote button */
+@media (min-width:1024px) and (max-width:1279px){
+  .hdr-in{gap:12px}
+  .logo img{height:48px}
+  .logo-text b{font-size:21px}
+  .nav>ul{gap:2px}
+  .nav a,.nav button{padding:10px 8px;font-size:14px}
 }
 @media (min-width:1200px){
   .hdr-phone{display:flex}

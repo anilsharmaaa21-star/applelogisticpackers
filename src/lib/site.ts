@@ -86,6 +86,7 @@ export const INTERNAL_PATHS = new Set<string>([
   NAV.services,
   NAV.about,
   NAV.contact,
+  NAV.locations,
   NAV.branches,
   NAV.portfolio,
   NAV.privacy,
