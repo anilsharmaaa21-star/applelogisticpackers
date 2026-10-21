@@ -11,6 +11,7 @@ import { JsonLd } from '../JsonLd';
 import { formatDate } from '../LegalDoc';
 import { PageHero } from '../PageHero';
 import { RelatedServices } from '../PageParts';
+import { QuoteForm } from '../QuoteForm';
 
 export const blogPostMetadata = (p: BlogPost) =>
   pageMetadata({
@@ -40,7 +41,7 @@ export function BlogPostPage({ post: p }: { post: BlogPost }) {
       <PageHero title={p.h1} lead={p.excerpt} crumbs={crumbs} image={p.image} imageAlt={p.imageAlt} />
 
       <section className="section legal-sec" aria-label="Article">
-        <div className="wrap legal">
+        <div className="wrap legal post-layout">
           <aside className="legal-aside">
             <nav className="toc" aria-label="On this page">
               <p className="toc-h">On this page</p>
@@ -107,6 +108,11 @@ export function BlogPostPage({ post: p }: { post: BlogPost }) {
               date, so always rely on a written quote for your own move.
             </p>
           </article>
+
+          {/* Wide screens: the lead form rides along on the right (the left quote card hides there) */}
+          <aside className="post-rail" aria-label="Get a free quote">
+            <QuoteForm />
+          </aside>
         </div>
       </section>
 
