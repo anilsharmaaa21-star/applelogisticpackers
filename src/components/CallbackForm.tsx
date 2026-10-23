@@ -2,14 +2,23 @@
 
 import { useActionState } from 'react';
 import { requestCallback, type CallbackState } from '@/app/actions';
+import { emailLead } from '@/lib/web3forms';
 import { PHONE_PATTERN } from '@/lib/forms';
 import { WhatsAppGlyph } from './Icon';
 import { useJsFlag } from './useJsFlag';
 
 const initialState: CallbackState = { status: 'idle' };
 
+/** Validates on the server, then emails the lead from the browser (see lib/web3forms.ts). */
+async function submit(prev: CallbackState, formData: FormData): Promise<CallbackState> {
+  const state = await requestCallback(prev, formData);
+  if (state.status !== 'success' || !state.email) return state;
+  const emailed = await emailLead(state.email);
+  return { ...state, email: undefined, delivered: state.delivered || emailed };
+}
+
 export function CallbackForm() {
-  const [state, formAction, pending] = useActionState(requestCallback, initialState);
+  const [state, formAction, pending] = useActionState(submit, initialState);
   const jsFlag = useJsFlag();
 
   if (state.status === 'success') {

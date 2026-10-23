@@ -2,6 +2,7 @@
 
 import { redirect } from 'next/navigation';
 import { MOVE_TYPES, SITE } from '@/lib/site';
+import type { LeadEmail } from '@/lib/web3forms';
 import { whatsappUrl } from '@/lib/whatsapp';
 
 type QuoteField = 'name' | 'phone' | 'date' | 'from' | 'to';
@@ -19,12 +20,12 @@ export type QuoteValues = {
 export type QuoteState =
   | { status: 'idle' }
   | { status: 'error'; message: string; errors: Partial<Record<QuoteField, string>>; values: QuoteValues }
-  | { status: 'success'; name: string; phone: string; waUrl: string; delivered: boolean };
+  | { status: 'success'; name: string; phone: string; waUrl: string; delivered: boolean; email?: LeadEmail };
 
 export type CallbackState =
   | { status: 'idle' }
   | { status: 'error'; message: string; phone: string }
-  | { status: 'success'; waUrl: string; delivered: boolean };
+  | { status: 'success'; waUrl: string; delivered: boolean; email?: LeadEmail };
 
 const text = (formData: FormData, key: string, max: number) =>
   String(formData.get(key) ?? '')
@@ -39,6 +40,12 @@ function normalisePhone(raw: string) {
   if (digits.length === 11 && digits.startsWith('0')) digits = digits.slice(1);
   return /^[6-9]\d{9}$/.test(digits) ? `+91${digits}` : null;
 }
+
+/*
+ * Leads are emailed through Web3Forms by the browser once the action returns
+ * `email` (its free plan rejects server-side submissions), so the action only
+ * validates and shapes the lead. Spam caught by the honeypot never gets `email`.
+ */
 
 /**
  * The client forms set `js=1` after hydration. Without it the form was posted by
@@ -121,7 +128,19 @@ export async function submitQuote(_prev: QuoteState, formData: FormData): Promis
   const delivered = await deliverLead({ kind: 'quote', ...values, phone });
   const waUrl = whatsappUrl(summary);
   finishWithoutJs(formData, delivered, waUrl);
-  return { status: 'success', name: values.name, phone, waUrl, delivered };
+  const email: LeadEmail = {
+    subject: `New moving enquiry: ${values.name}, ${values.from} to ${values.to}`,
+    fields: {
+      Name: values.name,
+      Phone: phone,
+      'Move type': values.type,
+      'Move date': values.date || 'Flexible',
+      'Moving from': values.from,
+      'Moving to': values.to,
+      ...(values.message && { Notes: values.message }),
+    },
+  };
+  return { status: 'success', name: values.name, phone, waUrl, delivered, email };
 }
 
 export async function requestCallback(_prev: CallbackState, formData: FormData): Promise<CallbackState> {
@@ -134,5 +153,6 @@ export async function requestCallback(_prev: CallbackState, formData: FormData):
   const delivered = await deliverLead({ kind: 'callback', phone });
   const waUrl = whatsappUrl(`Please call me back about a move. My number: ${phone}`);
   finishWithoutJs(formData, delivered, waUrl);
-  return { status: 'success', waUrl, delivered };
+  const email: LeadEmail = { subject: `Callback request: ${phone}`, fields: { Phone: phone, Request: 'Please call me back' } };
+  return { status: 'success', waUrl, delivered, email };
 }

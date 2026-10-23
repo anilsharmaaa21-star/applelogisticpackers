@@ -2,12 +2,21 @@
 
 import { useActionState, useEffect, useRef, type ReactNode } from 'react';
 import { submitQuote, type QuoteState } from '@/app/actions';
+import { emailLead } from '@/lib/web3forms';
 import { PHONE_PATTERN } from '@/lib/forms';
 import { MOVE_TYPES, SITE, type MoveType } from '@/lib/site';
 import { Icon, WhatsAppGlyph, type IconName } from './Icon';
 import { useJsFlag } from './useJsFlag';
 
 const initialState: QuoteState = { status: 'idle' };
+
+/** Validates on the server, then emails the lead from the browser (see lib/web3forms.ts). */
+async function submit(prev: QuoteState, formData: FormData): Promise<QuoteState> {
+  const state = await submitQuote(prev, formData);
+  if (state.status !== 'success' || !state.email) return state;
+  const emailed = await emailLead(state.email);
+  return { ...state, email: undefined, delivered: state.delivered || emailed };
+}
 
 function Field({
   id,
@@ -44,7 +53,7 @@ function Field({
  * `defaultType` pre-selects the move type, e.g. on a service page.
  */
 export function QuoteForm({ defaultType = MOVE_TYPES[0].value }: { defaultType?: MoveType }) {
-  const [state, formAction, pending] = useActionState(submitQuote, initialState);
+  const [state, formAction, pending] = useActionState(submit, initialState);
   const dateRef = useRef<HTMLInputElement>(null);
   const jsFlag = useJsFlag();
 

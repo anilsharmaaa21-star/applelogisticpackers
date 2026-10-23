@@ -56,9 +56,13 @@ limits, claim windows) to the written quotation; have them reviewed by a lawyer.
 
 Both forms post to Server Actions and work with or without JavaScript.
 
-- Set `LEAD_WEBHOOK_URL` (see `.env.example`) to receive every lead as JSON.
-  Visitors then see a thank-you message (or `/thank-you` without JavaScript).
-- Without it, visitors get a one-tap WhatsApp message to +91 88727 73000 with their details pre-filled.
+- Every lead is emailed to applelogisticspackers@gmail.com through [Web3Forms](https://web3forms.com)
+  (`src/lib/web3forms.ts`). The Server Action validates the lead and the browser sends it, because the
+  Web3Forms free plan rejects server-side submissions. The access key is a public form ID, not a secret;
+  in the Web3Forms dashboard, allow only `applelogisticspackers.in` so other sites can't use it.
+- Optionally set `LEAD_WEBHOOK_URL` (see `.env.example`) to also receive every lead as JSON.
+- If the email can't be sent (or JavaScript is off and no webhook is set), visitors get a one-tap
+  WhatsApp message to +91 88727 73000 with their details pre-filled, so no lead is lost.
 
 `/thank-you` is `noindex` and can be used as a conversion goal in Google Ads / GA4.
 
