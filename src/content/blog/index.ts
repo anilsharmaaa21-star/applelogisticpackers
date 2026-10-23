@@ -1,8 +1,22 @@
 import { accurateQuote } from './how-to-get-an-accurate-packers-and-movers-quote-in-chandigarh';
+import { localMovingPosts } from './posts/local-moving';
+import { mohaliGuidesPosts } from './posts/mohali-guides';
+import { costGuidesPosts } from './posts/cost-guides';
+import { packingGuidesPosts } from './posts/packing-guides';
+import { safetyGuidesPosts } from './posts/safety-guides';
+import { intercityVehiclePosts } from './posts/intercity-vehicle';
 import type { BlogPost } from './types';
 
-/** Posts rebuilt in this app, newest first. Add each new one here and to BUILT_BLOG_POSTS in site.ts. */
-export const BLOG_POSTS: BlogPost[] = [accurateQuote];
+/** Posts rebuilt in this app. */
+export const BLOG_POSTS: BlogPost[] = [
+  accurateQuote,
+  ...localMovingPosts,
+  ...mohaliGuidesPosts,
+  ...costGuidesPosts,
+  ...packingGuidesPosts,
+  ...safetyGuidesPosts,
+  ...intercityVehiclePosts,
+];
 
 export const BLOG_TITLE = 'Moving Guides and Tips';
 export const BLOG_DESCRIPTION =
@@ -10,6 +24,7 @@ export const BLOG_DESCRIPTION =
 export const BLOG_FEED = '/blog/rss.xml';
 
 export { LEGACY_POSTS } from './legacy';
+export { ALL_BLOG_SLUGS, ALL_BLOG_PATHS } from './slugs';
 
 /** Link to a post. A raw "?" would start a query string, so it is percent-encoded. */
 export const blogHref = (slug: string) => `/blog/${slug.replace(/\?/g, '%3F')}`;

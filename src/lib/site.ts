@@ -1,4 +1,5 @@
 import type { StaticImageData } from 'next/image';
+import { ALL_BLOG_PATHS } from '@/content/blog/slugs';
 
 import householdImg from '@/assets/images/household-shifting-chandigarh.jpg';
 import officeImg from '@/assets/images/office-shifting-chandigarh.jpg';
@@ -231,7 +232,7 @@ export const BUILT_LOCATIONS = ['/mohali', '/panchkula', '/zirakpur', '/kharar-c
 for (const slug of BUILT_LOCATIONS) INTERNAL_PATHS.add(slug);
 
 /** Blog posts already rebuilt in this app (content in src/content/blog). The rest are still on the current site. */
-export const BUILT_BLOG_POSTS = ['/blog/how-to-get-an-accurate-packers-and-movers-quote-in-chandigarh'];
+export const BUILT_BLOG_POSTS = ALL_BLOG_PATHS;
 INTERNAL_PATHS.add(NAV.blog);
 for (const path of BUILT_BLOG_POSTS) INTERNAL_PATHS.add(path);
 
