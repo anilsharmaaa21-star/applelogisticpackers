@@ -1,3 +1,4 @@
+import { baltanaPackersMoversBookingChecklist } from './posts/baltana-packers-movers-booking-checklist';
 import { dhakoliFlatShiftingRulesChecklist } from './posts/dhakoli-flat-shifting-rules-checklist';
 import { panchkulaRatesProcessTips } from './posts/panchkula-rates-process-tips';
 import { accurateQuote } from './how-to-get-an-accurate-packers-and-movers-quote-in-chandigarh';
@@ -11,6 +12,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  baltanaPackersMoversBookingChecklist,
   dhakoliFlatShiftingRulesChecklist,
   panchkulaRatesProcessTips,
   accurateQuote,
