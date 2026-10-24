@@ -13,6 +13,7 @@ const legacyOrigin = process.env.LEGACY_ORIGIN?.replace(/\/$/, '');
  * rankings carry over and nothing 404s.
  */
 const RETIRED_SERVICE_URLS: [from: string, to: string][] = [
+  ['/kharar', '/kharar-chandigarh'],
   ['/vehicle-transportation', '/car-transportation'],
   ['/car-transporation', '/car-transportation'],
   ['/household-shifting', '/house-shifting'],

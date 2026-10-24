@@ -1,3 +1,4 @@
+import { khararToChandigarhMovingChecklistFamilies } from './posts/kharar-to-chandigarh-moving-checklist-families';
 import { baltanaPackersMoversBookingChecklist } from './posts/baltana-packers-movers-booking-checklist';
 import { dhakoliFlatShiftingRulesChecklist } from './posts/dhakoli-flat-shifting-rules-checklist';
 import { panchkulaRatesProcessTips } from './posts/panchkula-rates-process-tips';
@@ -12,6 +13,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  khararToChandigarhMovingChecklistFamilies,
   baltanaPackersMoversBookingChecklist,
   dhakoliFlatShiftingRulesChecklist,
   panchkulaRatesProcessTips,
