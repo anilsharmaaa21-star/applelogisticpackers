@@ -1,3 +1,4 @@
+import { jalandharPackersMoversHowToChoose } from './posts/jalandhar-packers-movers-how-to-choose';
 import { khararToChandigarhMovingChecklistFamilies } from './posts/kharar-to-chandigarh-moving-checklist-families';
 import { baltanaPackersMoversBookingChecklist } from './posts/baltana-packers-movers-booking-checklist';
 import { dhakoliFlatShiftingRulesChecklist } from './posts/dhakoli-flat-shifting-rules-checklist';
@@ -13,6 +14,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  jalandharPackersMoversHowToChoose,
   khararToChandigarhMovingChecklistFamilies,
   baltanaPackersMoversBookingChecklist,
   dhakoliFlatShiftingRulesChecklist,
