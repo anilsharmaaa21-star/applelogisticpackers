@@ -1,3 +1,4 @@
+import { officeShiftingTricityWeekendMovePlan } from './posts/office-shifting-tricity-weekend-move-plan-it-setup';
 import { baddiNalagarhIndustrialRelocation } from './posts/baddi-nalagarh-industrial-relocation';
 import { carBikeTransportChandigarhShimlaManali } from './posts/car-bike-transport-chandigarh-shimla-manali-carrier-vs-self-drive';
 import { jalandharPackersMoversHowToChoose } from './posts/jalandhar-packers-movers-how-to-choose';
@@ -16,6 +17,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  officeShiftingTricityWeekendMovePlan,
   baddiNalagarhIndustrialRelocation,
   carBikeTransportChandigarhShimlaManali,
   jalandharPackersMoversHowToChoose,
