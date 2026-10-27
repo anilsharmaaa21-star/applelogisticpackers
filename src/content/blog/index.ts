@@ -1,3 +1,4 @@
+import { threeBhkFlatShiftingChandigarh } from './posts/three-bhk-flat-shifting-chandigarh';
 import { twoBhkFlatShiftingChandigarh } from './posts/two-bhk-flat-shifting-chandigarh';
 import { oneBhkRoomShiftingChandigarh } from './posts/one-bhk-room-shifting-chandigarh';
 import { chandigarhToPatialaJalandharShiftingGuide } from './posts/chandigarh-to-patiala-jalandhar-shifting-guide';
@@ -20,6 +21,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  threeBhkFlatShiftingChandigarh,
   twoBhkFlatShiftingChandigarh,
   oneBhkRoomShiftingChandigarh,
   chandigarhToPatialaJalandharShiftingGuide,
