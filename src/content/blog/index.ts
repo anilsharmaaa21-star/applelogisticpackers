@@ -1,3 +1,4 @@
+import { fourBhkApartmentShiftingChandigarh } from './posts/four-bhk-apartment-shifting-chandigarh';
 import { threeBhkFlatShiftingChandigarh } from './posts/three-bhk-flat-shifting-chandigarh';
 import { twoBhkFlatShiftingChandigarh } from './posts/two-bhk-flat-shifting-chandigarh';
 import { oneBhkRoomShiftingChandigarh } from './posts/one-bhk-room-shifting-chandigarh';
@@ -21,6 +22,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  fourBhkApartmentShiftingChandigarh,
   threeBhkFlatShiftingChandigarh,
   twoBhkFlatShiftingChandigarh,
   oneBhkRoomShiftingChandigarh,
