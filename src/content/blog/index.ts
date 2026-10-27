@@ -1,3 +1,4 @@
+import { carBikeTransportChandigarhShimlaManali } from './posts/car-bike-transport-chandigarh-shimla-manali-carrier-vs-self-drive';
 import { jalandharPackersMoversHowToChoose } from './posts/jalandhar-packers-movers-how-to-choose';
 import { khararToChandigarhMovingChecklistFamilies } from './posts/kharar-to-chandigarh-moving-checklist-families';
 import { baltanaPackersMoversBookingChecklist } from './posts/baltana-packers-movers-booking-checklist';
@@ -14,6 +15,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  carBikeTransportChandigarhShimlaManali,
   jalandharPackersMoversHowToChoose,
   khararToChandigarhMovingChecklistFamilies,
   baltanaPackersMoversBookingChecklist,
