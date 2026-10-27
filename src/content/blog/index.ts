@@ -1,3 +1,4 @@
+import { packersAndMoversChargesChandigarhTricity } from './posts/packers-and-movers-charges-in-chandigarh-tricity';
 import { fourBhkApartmentShiftingChandigarh } from './posts/four-bhk-apartment-shifting-chandigarh';
 import { threeBhkFlatShiftingChandigarh } from './posts/three-bhk-flat-shifting-chandigarh';
 import { twoBhkFlatShiftingChandigarh } from './posts/two-bhk-flat-shifting-chandigarh';
@@ -22,6 +23,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  packersAndMoversChargesChandigarhTricity,
   fourBhkApartmentShiftingChandigarh,
   threeBhkFlatShiftingChandigarh,
   twoBhkFlatShiftingChandigarh,
