@@ -1,3 +1,4 @@
+import { ludhiana } from './ludhiana';
 import { mohali } from './mohali';
 import { panchkula } from './panchkula';
 import { zirakpur } from './zirakpur';
@@ -21,6 +22,6 @@ import { rampurBushahr } from './rampur-bushahr-himachal';
 import type { LocationContent } from './types';
 
 /** Content for every rebuilt location page, in LOCATIONS order. Each has a route at src/app/<slug>/page.tsx. */
-export const LOCATION_PAGES: LocationContent[] = [mohali, panchkula, zirakpur, kharar, dhakoli, baltana, deraBassi, pinjore, baddi, ambala, patiala, rajpura, banur, jalandhar, shimla, dharamshala, palampur, kinnaur, sholtu, rampurBushahr];
+export const LOCATION_PAGES: LocationContent[] = [ludhiana, mohali, panchkula, zirakpur, kharar, dhakoli, baltana, deraBassi, pinjore, baddi, ambala, patiala, rajpura, banur, jalandhar, shimla, dharamshala, palampur, kinnaur, sholtu, rampurBushahr];
 
 export type { LocationContent } from './types';

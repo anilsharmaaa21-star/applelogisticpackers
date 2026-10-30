@@ -68,6 +68,49 @@ export const GEO = {
   }
  },
  "locations": {
+  "/ludhiana": {
+   "lat": 30.90902,
+   "lng": 75.8516,
+   "kmFromHeadOffice": 105.4,
+   "kmTo": {
+    "Delhi": 310,
+    "Gurugram": 345,
+    "Noida": 330,
+    "Jaipur": 510,
+    "Dehradun": 245,
+    "Ludhiana": 0,
+    "Amritsar": 141,
+    "Jammu": 265,
+    "Shimla": 217,
+    "Manali": 310,
+    "Mumbai": 1620,
+    "Pune": 1670,
+    "Bengaluru": 2420,
+    "Hyderabad": 1880
+   },
+   "kmToLocation": {
+    "/mohali": 91,
+    "/panchkula": 114,
+    "/zirakpur": 111,
+    "/kharar-chandigarh": 85,
+    "/dhakoli-zirakpur": 113,
+    "/baltana": 112,
+    "/dera-bassi": 121,
+    "/pinjore": 116,
+    "/baddi": 105,
+    "/ambala": 147,
+    "/patiala": 95,
+    "/rajpura-panjab": 114,
+    "/banur-panjab": 100,
+    "/ramgarh-jalandhar": 59,
+    "/shimla": 217,
+    "/dharmshala": 194,
+    "/palampur": 199,
+    "/kinnaur": 435,
+    "/sholtu-kinnaur": 405,
+    "/rampur-bushahr-himachal": 338
+   }
+  },
   "/mohali": {
    "lat": 30.69088,
    "lng": 76.71149,

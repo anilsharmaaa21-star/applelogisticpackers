@@ -228,7 +228,7 @@ export const SERVICES: Service[] = [
 for (const s of SERVICES) INTERNAL_PATHS.add(s.slug);
 
 /** Location pages already rebuilt in this app (content in src/content/locations). */
-export const BUILT_LOCATIONS = ['/mohali', '/panchkula', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal'];
+export const BUILT_LOCATIONS = ['/ludhiana', '/mohali', '/panchkula', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal'];
 for (const slug of BUILT_LOCATIONS) INTERNAL_PATHS.add(slug);
 
 /** Blog posts already rebuilt in this app (content in src/content/blog). The rest are still on the current site. */
@@ -414,6 +414,7 @@ export const FAQS: Faq[] = [
 ];
 
 export const LOCATIONS = [
+  { name: 'Ludhiana', slug: '/ludhiana' },
   { name: 'Mohali', slug: '/mohali' },
   { name: 'Panchkula', slug: '/panchkula' },
   { name: 'Zirakpur', slug: '/zirakpur' },
