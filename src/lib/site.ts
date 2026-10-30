@@ -231,6 +231,7 @@ for (const s of SERVICES) INTERNAL_PATHS.add(s.slug);
 export const BUILT_LOCATIONS = ['/ludhiana', '/mohali', '/panchkula', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal'];
 for (const slug of BUILT_LOCATIONS) INTERNAL_PATHS.add(slug);
 INTERNAL_PATHS.add('/chandigarh-to-shimla-packers-and-movers');
+INTERNAL_PATHS.add('/chandigarh-to-manali-packers-and-movers');
 
 /** Blog posts already rebuilt in this app (content in src/content/blog). The rest are still on the current site. */
 export const BUILT_BLOG_POSTS = ALL_BLOG_PATHS;

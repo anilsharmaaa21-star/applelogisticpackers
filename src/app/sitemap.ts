@@ -69,6 +69,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: absoluteUrl('/chandigarh-to-manali-packers-and-movers'),
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: absoluteUrl(NAV.branches),
       lastModified,
       changeFrequency: 'monthly',
