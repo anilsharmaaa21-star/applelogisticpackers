@@ -52,7 +52,15 @@ function Field({
  * enhancement); with JavaScript it submits in place and shows a pending state.
  * `defaultType` pre-selects the move type, e.g. on a service page.
  */
-export function QuoteForm({ defaultType = MOVE_TYPES[0].value }: { defaultType?: MoveType }) {
+export function QuoteForm({
+  defaultType = MOVE_TYPES[0].value,
+  defaultFrom,
+  defaultTo,
+}: {
+  defaultType?: MoveType;
+  defaultFrom?: string;
+  defaultTo?: string;
+}) {
   const [state, formAction, pending] = useActionState(submit, initialState);
   const dateRef = useRef<HTMLInputElement>(null);
   const jsFlag = useJsFlag();
@@ -173,7 +181,7 @@ export function QuoteForm({ defaultType = MOVE_TYPES[0].value }: { defaultType?:
             autoComplete="address-level2"
             required
             maxLength={80}
-            defaultValue={values?.from}
+            defaultValue={values?.from ?? defaultFrom}
             {...invalid('from', 'q-from')}
           />
         </Field>
@@ -185,7 +193,7 @@ export function QuoteForm({ defaultType = MOVE_TYPES[0].value }: { defaultType?:
             placeholder="Moving to (city / area)*"
             required
             maxLength={80}
-            defaultValue={values?.to}
+            defaultValue={values?.to ?? defaultTo}
             {...invalid('to', 'q-to')}
           />
         </Field>

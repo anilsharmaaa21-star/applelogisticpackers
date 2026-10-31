@@ -70,6 +70,8 @@ export function QuoteHero({
   image,
   moveType,
   whatsappText,
+  defaultFrom,
+  defaultTo,
 }: {
   crumbs: Crumb[];
   kicker: string;
@@ -79,6 +81,8 @@ export function QuoteHero({
   image?: { src: StaticImageData; alt: string; position?: string };
   moveType: MoveType;
   whatsappText: string;
+  defaultFrom?: string;
+  defaultTo?: string;
 }) {
   return (
     <section className="hero svc-hero" aria-labelledby="page-title">
@@ -134,7 +138,7 @@ export function QuoteHero({
           {SITE.rating.value} on Google · {SITE.rating.count}+ reviews
         </p>
       </div>
-      <QuoteForm defaultType={moveType} />
+      <QuoteForm defaultType={moveType} defaultFrom={defaultFrom} defaultTo={defaultTo} />
     </section>
   );
 }

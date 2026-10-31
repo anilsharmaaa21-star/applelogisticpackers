@@ -81,6 +81,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: absoluteUrl('/packers-and-movers-chandigarh-to-amritsar'),
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
       url: absoluteUrl(NAV.branches),
       lastModified,
       changeFrequency: 'monthly',
