@@ -237,6 +237,7 @@ INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-amritsar');
 INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-yamunanagar');
 INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-kurukshetra');
 INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-karnal');
+INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-dehradun');
 
 /** Blog posts already rebuilt in this app (content in src/content/blog). The rest are still on the current site. */
 export const BUILT_BLOG_POSTS = ALL_BLOG_PATHS;
