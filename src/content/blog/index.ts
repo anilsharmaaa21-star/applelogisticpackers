@@ -1,3 +1,4 @@
+import { localHouseShiftingInPalampur } from './posts/local-house-shifting-in-palampur-cost-process-tips';
 import { chandigarhToDelhiShiftingGuide } from './posts/chandigarh-to-delhi-shifting-guide';
 import { packersAndMoversChargesChandigarhTricity } from './posts/packers-and-movers-charges-in-chandigarh-tricity';
 import { fourBhkApartmentShiftingChandigarh } from './posts/four-bhk-apartment-shifting-chandigarh';
@@ -24,6 +25,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  localHouseShiftingInPalampur,
   chandigarhToDelhiShiftingGuide,
   packersAndMoversChargesChandigarhTricity,
   fourBhkApartmentShiftingChandigarh,
