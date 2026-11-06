@@ -228,7 +228,7 @@ export const SERVICES: Service[] = [
 for (const s of SERVICES) INTERNAL_PATHS.add(s.slug);
 
 /** Location pages already rebuilt in this app (content in src/content/locations). */
-export const BUILT_LOCATIONS = ['/ludhiana', '/mohali', '/panchkula', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal', '/yamunanagar'];
+export const BUILT_LOCATIONS = ['/ludhiana', '/mohali', '/panchkula', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal', '/yamunanagar', '/nalagarh'];
 for (const slug of BUILT_LOCATIONS) INTERNAL_PATHS.add(slug);
 INTERNAL_PATHS.add('/chandigarh-to-shimla-packers-and-movers');
 INTERNAL_PATHS.add('/chandigarh-to-manali-packers-and-movers');
@@ -444,6 +444,7 @@ export const LOCATIONS = [
   { name: 'Sholtu (Kinnaur)', slug: '/sholtu-kinnaur' },
   { name: 'Rampur Bushahr', slug: '/rampur-bushahr-himachal' },
   { name: 'Yamunanagar', slug: '/yamunanagar' },
+  { name: 'Nalagarh', slug: '/nalagarh' },
 ] as const;
 
 export const BRANCHES = [
