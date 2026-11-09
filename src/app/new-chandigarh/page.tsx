@@ -269,6 +269,12 @@ export default function NewChandigarhPage() {
               </tbody>
             </table>
           </div>
+
+          <div className="copy copy-wide" style={{ marginTop: '28px' }}>
+            <p>
+              <strong>Direct Corridor to Industrial &amp; Timber Hubs:</strong> For families and business owners relocating between Haryana&apos;s industrial belt and New Chandigarh, we provide dedicated daily transport. If you are planning a move to or from Haryana&apos;s twin cities, check out our trusted <AppLink href="https://www.applelogisticspackers.in/yamunanagar">packers and movers yamuna nagar</AppLink> branch operations for complete doorstep packing, closed container vehicles, and zero-damage delivery.
+            </p>
+          </div>
         </div>
       </section>
 
@@ -531,6 +537,18 @@ export default function NewChandigarhPage() {
                 <h3>Himachal Foothill Transit &amp; Baddi Highway Proximity</h3>
                 <p>
                   New Chandigarh is the gateway to the Baddi–Barotiwala–Nalagarh (BBN) industrial and pharmaceutical hub, located just 28 km away via the Siswan Dam Road (NH 105). Corporate executives, pharmaceutical plant managers, and scientists relocating between Baddi and residential townships in New Chandigarh benefit from our specialized daily corridor shuttle service with same-day doorstep setup.
+                </p>
+              </div>
+            </article>
+
+            <article className="why">
+              <i>
+                <Icon name="route" />
+              </i>
+              <div>
+                <h3>Mullanpur Garibdass Old Town &amp; Foothill Village Narrow Streets</h3>
+                <p>
+                  While master-planned sectors (GMADA EcoCity 1 &amp; 2, Omaxe, and DLF) boast expansive 100ft to 200ft wide dividing boulevards, properties adjoining Mullanpur Garibdass old township, village Tira, Majra, and the Gurdwara Ratwara Sahib road feature narrow 10-to-14 foot lanes with tight blind turns, overhead low-hanging power cables, and bustling local markets. Large 19ft or 24ft multi-axle container vehicles cannot turn inside these lanes. Apple Logistics stages the heavy container truck along the broad arterial ring road and deploys compact 9ft Tata Ace (Chhota Hathi) and Mahindra Bolero feeder pickup shuttles to deliver goods directly to your gate without causing traffic gridlocks or risking damage to boundary walls.
                 </p>
               </div>
             </article>
@@ -889,6 +907,12 @@ export default function NewChandigarhPage() {
                   <td>2 to 4 hours (Same-Day)</td>
                 </tr>
                 <tr>
+                  <th scope="row">New Chandigarh to Yamunanagar / Jagadhri</th>
+                  <td>PR-4 → Panchkula → Saha NH 344 Four-Lane Highway</td>
+                  <td>~120 km</td>
+                  <td>2.5 to 3.5 hours (Same-Day)</td>
+                </tr>
+                <tr>
                   <th scope="row">New Chandigarh to Dehradun</th>
                   <td>NH 7 via Paonta Sahib &amp; Herbertpur</td>
                   <td>~175 km</td>
@@ -990,6 +1014,89 @@ export default function NewChandigarhPage() {
                 </li>
               ))}
             </ol>
+          </div>
+        </div>
+      </section>
+
+      {/* Nearby Location Hubs */}
+      <section className="section svc-sec pt-0" id="nearby-branches">
+        <div className="wrap">
+          <SectionHead
+            id="nearby-branches"
+            eyebrow="Tricity Network"
+            title="Nearby Relocation Hubs We Serve"
+            lead="Planning a move in an adjacent sector, suburban satellite town, or corporate zone? Explore our dedicated branch hubs across the Chandigarh Tricity cluster:"
+          />
+          <div className="why-grid values" style={{ marginTop: '28px' }}>
+            <article className="why rv">
+              <i>
+                <Icon name="pin" />
+              </i>
+              <div>
+                <h3>
+                  <AppLink href="/mohali">Packers and Movers Mohali</AppLink>
+                </h3>
+                <p>
+                  Comprehensive residential and corporate relocation across Mohali Phases 1–11, Sectors 67–82, and Mohali IT City (~14 km via PR-4 Expressway).
+                </p>
+              </div>
+            </article>
+
+            <article className="why rv">
+              <i>
+                <Icon name="pin" />
+              </i>
+              <div>
+                <h3>
+                  <AppLink href="/kharar-chandigarh">Packers and Movers Kharar</AppLink>
+                </h3>
+                <p>
+                  Low-budget student flat and 1/2 BHK shifting in Sunny Enclave, Gillco Valley, and Chandigarh University (Gharuan) belt (~8 km via PR-4).
+                </p>
+              </div>
+            </article>
+
+            <article className="why rv">
+              <i>
+                <Icon name="pin" />
+              </i>
+              <div>
+                <h3>
+                  <AppLink href="/baddi">Packers and Movers Baddi</AppLink>
+                </h3>
+                <p>
+                  Specialized pharmaceutical and industrial machinery shifting connecting New Chandigarh directly via Siswan Dam Road NH 105 (~28 km).
+                </p>
+              </div>
+            </article>
+
+            <article className="why rv">
+              <i>
+                <Icon name="pin" />
+              </i>
+              <div>
+                <h3>
+                  <AppLink href="/panchkula">Packers and Movers Panchkula</AppLink>
+                </h3>
+                <p>
+                  Premium household moving and secure packing services across Panchkula Sectors 2, 4, 20, 21, and Mansa Devi Complex (~22 km).
+                </p>
+              </div>
+            </article>
+
+            <article className="why rv">
+              <i>
+                <Icon name="pin" />
+              </i>
+              <div>
+                <h3>
+                  <AppLink href="https://www.applelogisticspackers.in/yamunanagar">packers and movers yamuna nagar</AppLink>
+                </h3>
+                <p>
+                  Door-to-door relocation connecting New Chandigarh with Haryana&apos;s twin cities of Yamunanagar and Jagadhri via NH 344 (~120 km).
+                </p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
