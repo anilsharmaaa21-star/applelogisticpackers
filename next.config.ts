@@ -24,6 +24,7 @@ const RETIRED_SERVICE_URLS: [from: string, to: string][] = [
   ['/office-goods-shifting', '/office-shifting'],
   ['/commercial-goods', '/office-shifting'],
   ['/machinery-shifting', '/office-shifting'],
+  ['/blog/students-and-pg-room-shifting-chandigarh-mohali', '/students-and-pg-room-shifting-chandigarh-mohali'],
 ];
 
 const securityHeaders = [

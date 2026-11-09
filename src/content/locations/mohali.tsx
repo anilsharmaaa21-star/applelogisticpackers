@@ -350,6 +350,7 @@ export const mohali: LocationContent = {
 
   reviews: ['Neha Verma', 'Ritika Saini'],
   guides: [
+    { href: '/students-and-pg-room-shifting-chandigarh-mohali', label: 'Students & PG Room Shifting in Chandigarh & Mohali' },
     { href: '/blog/packers-and-movers-in-mohali-pricing-process-tips', label: 'Packers and movers in Mohali: pricing, process and tips' },
     {
       href: '/blog/moving-to-mohali-here-everything-you-need-to-know-about-packers-and-movers',

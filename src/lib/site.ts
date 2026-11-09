@@ -228,7 +228,7 @@ export const SERVICES: Service[] = [
 for (const s of SERVICES) INTERNAL_PATHS.add(s.slug);
 
 /** Location pages already rebuilt in this app (content in src/content/locations). */
-export const BUILT_LOCATIONS = ['/ludhiana', '/mohali', '/panchkula', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal', '/yamunanagar', '/nalagarh'];
+export const BUILT_LOCATIONS = ['/ludhiana', '/mohali', '/panchkula', '/new-chandigarh', '/zirakpur', '/kharar-chandigarh', '/dhakoli-zirakpur', '/baltana', '/dera-bassi', '/pinjore', '/baddi', '/ambala', '/patiala', '/rajpura-panjab', '/banur-panjab', '/ramgarh-jalandhar', '/shimla', '/dharmshala', '/palampur', '/kinnaur', '/sholtu-kinnaur', '/rampur-bushahr-himachal', '/yamunanagar', '/nalagarh'];
 for (const slug of BUILT_LOCATIONS) INTERNAL_PATHS.add(slug);
 INTERNAL_PATHS.add('/chandigarh-to-shimla-packers-and-movers');
 INTERNAL_PATHS.add('/chandigarh-to-manali-packers-and-movers');
@@ -238,6 +238,9 @@ INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-yamunanagar');
 INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-kurukshetra');
 INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-karnal');
 INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-dehradun');
+INTERNAL_PATHS.add('/new-chandigarh');
+INTERNAL_PATHS.add('/branches/new-chandigarh');
+INTERNAL_PATHS.add('/students-and-pg-room-shifting-chandigarh-mohali');
 
 /** Blog posts already rebuilt in this app (content in src/content/blog). The rest are still on the current site. */
 export const BUILT_BLOG_POSTS = ALL_BLOG_PATHS;
@@ -421,7 +424,7 @@ export const FAQS: Faq[] = [
   },
 ];
 
-export const LOCATIONS = [
+export const LOCATIONS = [{ name: 'New Chandigarh', slug: '/new-chandigarh' },
   { name: 'Ludhiana', slug: '/ludhiana' },
   { name: 'Mohali', slug: '/mohali' },
   { name: 'Panchkula', slug: '/panchkula' },
@@ -462,7 +465,7 @@ export const BRANCHES = [
 ] as const;
 
 /** Cities listed as `areaServed` in structured data. */
-export const AREA_SERVED = ['Chandigarh', 'Mohali', 'Panchkula', 'Zirakpur', 'Kharar', 'Dera Bassi', 'Ambala', 'Patiala', 'Shimla'];
+export const AREA_SERVED = ['Chandigarh', 'Mohali', 'Panchkula', 'New Chandigarh', 'Zirakpur', 'Kharar', 'Dera Bassi', 'Ambala', 'Patiala', 'Shimla'];
 
 export const absoluteUrl = (path: string) => new URL(path, SITE.url).toString();
 

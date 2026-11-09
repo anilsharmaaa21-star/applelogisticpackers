@@ -76,7 +76,7 @@ export function QuoteHero({
   crumbs: Crumb[];
   kicker: string;
   h1: ReactNode;
-  lead: string;
+  lead: ReactNode;
   highlights: string[];
   image?: { src: StaticImageData; alt: string; position?: string };
   moveType: MoveType;

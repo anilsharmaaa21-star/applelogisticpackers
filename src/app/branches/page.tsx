@@ -76,7 +76,7 @@ export default function BranchesPage() {
               these cities, as well as moves between any two cities in India.
             </p>
             <ul className="city-grid">
-              {['Chandigarh', 'Panchkula', 'Mohali', ...BRANCHES, 'Shimla'].filter((c, i, a) => a.indexOf(c) === i).map((c) => (
+              {['Chandigarh', 'Panchkula', 'Mohali', 'New Chandigarh', ...BRANCHES, 'Shimla'].filter((c, i, a) => a.indexOf(c) === i).map((c) => (
                 <li key={c}>
                   <Icon name="pin" />
                   Packers &amp; Movers {c}
@@ -94,6 +94,21 @@ export default function BranchesPage() {
                 </AppLink>
               ))}
             </nav>
+            <div style={{ marginTop: '24px', paddingTop: '18px', borderTop: '1px solid rgba(255,255,255,0.15)' }}>
+              <h4 style={{ color: '#fff', fontSize: '15px', fontWeight: 600, marginBottom: '8px' }}>
+                Students &amp; PG Room Shifting
+              </h4>
+              <p style={{ fontSize: '13.5px', color: '#B8C7D4', lineHeight: 1.5, marginBottom: '12px' }}>
+                Affordable 1 RK, 1 BHK, PG room and bike shifting across Chandigarh, Mohali, and Tricity campuses.
+              </p>
+              <AppLink
+                className="btn btn-y"
+                style={{ fontSize: '13px', padding: '8px 16px', display: 'inline-block' }}
+                href="/students-and-pg-room-shifting-chandigarh-mohali"
+              >
+                Student &amp; PG Shifting Guide →
+              </AppLink>
+            </div>
           </aside>
         </div>
       </section>
