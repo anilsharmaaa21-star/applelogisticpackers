@@ -111,6 +111,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: absoluteUrl('/students-and-pg-room-shifting-chandigarh-mohali'),
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
       url: absoluteUrl(NAV.branches),
       lastModified,
       changeFrequency: 'monthly',
