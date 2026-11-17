@@ -241,6 +241,10 @@ INTERNAL_PATHS.add('/packers-and-movers-chandigarh-to-dehradun');
 INTERNAL_PATHS.add('/new-chandigarh');
 INTERNAL_PATHS.add('/branches/new-chandigarh');
 INTERNAL_PATHS.add('/students-and-pg-room-shifting-chandigarh-mohali');
+INTERNAL_PATHS.add('/blog/chandigarh-to-jammu-packers-and-movers');
+INTERNAL_PATHS.add('/chandigarh-to-ropar-packers-and-movers');
+INTERNAL_PATHS.add('/ropar');
+INTERNAL_PATHS.add('/blog/chandigarh-to-ropar-packers-and-movers');
 
 /** Blog posts already rebuilt in this app (content in src/content/blog). The rest are still on the current site. */
 export const BUILT_BLOG_POSTS = ALL_BLOG_PATHS;
@@ -430,6 +434,7 @@ export const LOCATIONS = [{ name: 'New Chandigarh', slug: '/new-chandigarh' },
   { name: 'Panchkula', slug: '/panchkula' },
   { name: 'Zirakpur', slug: '/zirakpur' },
   { name: 'Kharar', slug: '/kharar-chandigarh' },
+  { name: 'Ropar (Rupnagar)', slug: '/ropar' },
   { name: 'Dhakoli', slug: '/dhakoli-zirakpur' },
   { name: 'Baltana', slug: '/baltana' },
   { name: 'Dera Bassi', slug: '/dera-bassi' },
@@ -450,7 +455,8 @@ export const LOCATIONS = [{ name: 'New Chandigarh', slug: '/new-chandigarh' },
   { name: 'Nalagarh', slug: '/nalagarh' },
 ] as const;
 
-export const BRANCHES = [
+export const BRANCHES = ['Jammu',
+  'Ropar',
   'Karnal',
   'Hisar',
   'Haridwar',
@@ -465,7 +471,7 @@ export const BRANCHES = [
 ] as const;
 
 /** Cities listed as `areaServed` in structured data. */
-export const AREA_SERVED = ['Chandigarh', 'Mohali', 'Panchkula', 'New Chandigarh', 'Zirakpur', 'Kharar', 'Dera Bassi', 'Ambala', 'Patiala', 'Shimla'];
+export const AREA_SERVED = ['Chandigarh', 'Mohali', 'Panchkula', 'New Chandigarh', 'Zirakpur', 'Kharar', 'Dera Bassi', 'Ambala', 'Patiala', 'Shimla', 'Ropar'];
 
 export const absoluteUrl = (path: string) => new URL(path, SITE.url).toString();
 

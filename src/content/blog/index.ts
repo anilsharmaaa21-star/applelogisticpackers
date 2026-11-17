@@ -1,3 +1,4 @@
+import { chandigarhToLudhianaSameDayShifting } from './posts/chandigarh-to-ludhiana-same-day-shifting';
 import { localHouseShiftingInPalampur } from './posts/local-house-shifting-in-palampur-cost-process-tips';
 import { chandigarhToDelhiShiftingGuide } from './posts/chandigarh-to-delhi-shifting-guide';
 import { packersAndMoversChargesChandigarhTricity } from './posts/packers-and-movers-charges-in-chandigarh-tricity';
@@ -25,6 +26,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  chandigarhToLudhianaSameDayShifting,
   localHouseShiftingInPalampur,
   chandigarhToDelhiShiftingGuide,
   packersAndMoversChargesChandigarhTricity,

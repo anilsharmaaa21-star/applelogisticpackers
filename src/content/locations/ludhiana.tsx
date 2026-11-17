@@ -367,6 +367,7 @@ export const ludhiana: LocationContent = {
 
   reviews: ['Rohit Sharma', 'Neha Verma', 'Amit Singh'],
   guides: [
+    { href: '/blog/chandigarh-to-ludhiana-same-day-shifting', label: 'Chandigarh to Ludhiana same-day shifting guide & rates' },
     { href: '/blog/how-to-get-an-accurate-packers-and-movers-quote-in-chandigarh', label: 'How to get an accurate moving quote' },
     { href: '/blog/best-packing-materials-used-by-top-packers-and-movers', label: 'Best packing materials used by top movers' },
     { href: '/blog/moving-checklist-10-things-to-do-before-the-packers-arrive', label: '10 things to do before movers arrive' },

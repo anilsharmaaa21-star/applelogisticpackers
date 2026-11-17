@@ -109,6 +109,36 @@ export default function BranchesPage() {
                 Student &amp; PG Shifting Guide →
               </AppLink>
             </div>
+            <div style={{ marginTop: '20px', paddingTop: '16px', borderTop: '1px solid rgba(255,255,255,0.15)' }}>
+              <h4 style={{ color: '#fff', fontSize: '15px', fontWeight: 600, marginBottom: '8px' }}>
+                Interstate &amp; Defence Relocation
+              </h4>
+              <p style={{ fontSize: '13.5px', color: '#B8C7D4', lineHeight: 1.5, marginBottom: '12px' }}>
+                Chandigarh to Jammu route guide: Lakhanpur border clearance, cantonment rules, 1/2/3 BHK rate card &amp; vehicle transport.
+              </p>
+              <AppLink
+                className="btn btn-y"
+                style={{ fontSize: '13px', padding: '8px 16px', display: 'inline-block' }}
+                href="/chandigarh-to-jammu-packers-and-movers"
+              >
+                Chandigarh to Jammu Moving Guide →
+              </AppLink>
+            </div>
+            <div style={{ marginTop: '20px', paddingTop: '16px', borderTop: '1px solid rgba(255,255,255,0.15)' }}>
+              <h4 style={{ color: '#fff', fontSize: '15px', fontWeight: 600, marginBottom: '8px' }}>
+                Ropar (Rupnagar) &amp; IIT Campus Shifting
+              </h4>
+              <p style={{ fontSize: '13.5px', color: '#B8C7D4', lineHeight: 1.5, marginBottom: '12px' }}>
+                Kharar-Kurali corridor: IIT Ropar faculty housing &amp; lab shifting, 1/2/3 BHK rate table, car/bike transport &amp; same-day delivery.
+              </p>
+              <AppLink
+                className="btn btn-y"
+                style={{ fontSize: '13px', padding: '8px 16px', display: 'inline-block' }}
+                href="/chandigarh-to-ropar-packers-and-movers"
+              >
+                Ropar Shifting Guide →
+              </AppLink>
+            </div>
           </aside>
         </div>
       </section>

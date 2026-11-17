@@ -81,6 +81,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.85,
     },
     {
+      url: absoluteUrl('/chandigarh-to-ropar-packers-and-movers'),
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: absoluteUrl('/blog/chandigarh-to-ropar-packers-and-movers'),
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
       url: absoluteUrl('/packers-and-movers-chandigarh-to-amritsar'),
       lastModified,
       changeFrequency: 'monthly',
