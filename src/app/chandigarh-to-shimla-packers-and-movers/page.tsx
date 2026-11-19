@@ -931,8 +931,12 @@ export default function ChandigarhToShimlaPage() {
                 <strong>Himachal Network:</strong> Discover our specialized regional support via{' '}
                 <AppLink href="/shimla" style={{ color: 'var(--yellow)', textDecoration: 'underline' }}>
                   Packers and Movers in Shimla
-                </AppLink>{' '}
-                and explore our full network across{' '}
+                </AppLink>
+                , read our seasonal{' '}
+                <AppLink href="/blog/shimla-solan-winter-house-shifting-guide" style={{ color: 'var(--yellow)', textDecoration: 'underline' }}>
+                  Shimla &amp; Solan Winter Shifting Guide
+                </AppLink>
+                , and explore our full network across{' '}
                 <AppLink href="/location" style={{ color: 'var(--yellow)', textDecoration: 'underline' }}>
                   All 20+ Service Locations
                 </AppLink>
