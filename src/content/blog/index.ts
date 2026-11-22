@@ -1,3 +1,4 @@
+import { baddiIndustrialAreaEmployeeRelocationGuide } from './posts/baddi-industrial-area-employee-relocation-guide';
 import { shimlaSolanWinterHouseShiftingGuide } from './posts/shimla-solan-winter-house-shifting-guide';
 import { chandigarhToLudhianaSameDayShifting } from './posts/chandigarh-to-ludhiana-same-day-shifting';
 import { localHouseShiftingInPalampur } from './posts/local-house-shifting-in-palampur-cost-process-tips';
@@ -27,6 +28,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  baddiIndustrialAreaEmployeeRelocationGuide,
   shimlaSolanWinterHouseShiftingGuide,
   chandigarhToLudhianaSameDayShifting,
   localHouseShiftingInPalampur,

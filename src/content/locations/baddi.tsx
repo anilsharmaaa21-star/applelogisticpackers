@@ -358,6 +358,7 @@ export const baddi: LocationContent = {
 
   reviews: ['Amit Singh', 'Kavita Arora', 'Vikas Mehta'],
   guides: [
+    { href: '/blog/baddi-industrial-area-employee-relocation-guide', label: 'Baddi Industrial Area Employee Relocation Guide' },
     { href: '/blog/office-relocation-checklist-for-businesses', label: 'Office relocation checklist for businesses' },
     { href: '/blog/how-to-get-an-accurate-packers-and-movers-quote-in-chandigarh', label: 'How to get an accurate moving quote' },
     {
