@@ -351,6 +351,10 @@ export const kinnaur: LocationContent = {
   reviews: ['Kavita Arora', 'Priya Malhotra'],
   guides: [
     {
+      href: '/blog/packers-and-movers-in-kinnaur-rates-and-challenges',
+      label: 'Packers and Movers in Kinnaur: Rates and Challenges',
+    },
+    {
       href: '/blog/challenges-of-moving-to-shimla-and-how-professional-packers-and-movers-solve-them',
       label: 'Challenges of a hill move: our Shimla guide',
     },

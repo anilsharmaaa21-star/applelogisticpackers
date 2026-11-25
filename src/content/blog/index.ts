@@ -1,3 +1,4 @@
+import { packersAndMoversInKinnaurRatesAndChallenges } from './posts/packers-and-movers-in-kinnaur-rates-and-challenges';
 import { baddiIndustrialAreaEmployeeRelocationGuide } from './posts/baddi-industrial-area-employee-relocation-guide';
 import { shimlaSolanWinterHouseShiftingGuide } from './posts/shimla-solan-winter-house-shifting-guide';
 import { chandigarhToLudhianaSameDayShifting } from './posts/chandigarh-to-ludhiana-same-day-shifting';
@@ -28,6 +29,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  packersAndMoversInKinnaurRatesAndChallenges,
   baddiIndustrialAreaEmployeeRelocationGuide,
   shimlaSolanWinterHouseShiftingGuide,
   chandigarhToLudhianaSameDayShifting,
