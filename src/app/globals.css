@@ -843,6 +843,8 @@ a.c-card:hover{border-color:transparent;box-shadow:var(--shadow)}
 .loc-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:32px 0 0;padding:0;list-style:none}
 .loc-cards .icard{min-height:210px;padding:16px;border-radius:20px}
 .loc-cards .icard h3{font-size:clamp(19px,1.9vw,26px)}
+.loc-cards .icard h3 a{color:#fff;text-decoration:none;transition:color .2s,text-decoration .2s}
+.loc-cards .icard h3 a:hover{color:var(--yellow);text-decoration:underline;text-underline-offset:3px}
 .loc-cards .icard p{font-size:13px;margin-top:4px}
 .loc-cards .tag{top:12px;left:12px;font-size:12px;padding:5px 11px}
 .loc-cards .arrow{width:34px;height:34px;top:10px;right:10px}

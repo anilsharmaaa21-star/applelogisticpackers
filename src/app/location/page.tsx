@@ -142,10 +142,12 @@ export default function LocationsPage() {
                   <li key={p.path} className="icard">
                     <Image src={p.photo.image} alt={p.photo.alt} fill sizes="(min-width: 900px) 24vw, 50vw" />
                     <span className="tag">{p.officeIndex !== undefined ? 'Branch office' : km(dist(p))}</span>
-                    <AppLink className="arrow stretched" href={p.path} aria-label={`Packers and movers in ${p.name}`}>
+                    <span className="arrow" aria-hidden="true">
                       <Icon name="arrow-ur" />
-                    </AppLink>
-                    <h3>{p.name}</h3>
+                    </span>
+                    <h3>
+                      <AppLink href={p.path}>{p.name}</AppLink>
+                    </h3>
                     <p>
                       {p.district === p.name ? p.state : `${p.district}, ${p.state}`}
                     </p>
