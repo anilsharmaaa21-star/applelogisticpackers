@@ -383,6 +383,10 @@ export const palampur: LocationContent = {
   reviews: ['Vikas Mehta', 'Rohit Sharma'],
   guides: [
     {
+      href: '/blog/best-packers-and-movers-in-palampur-guide',
+      label: 'Best Packers and Movers in Palampur: Complete Guide',
+    },
+    {
       href: '/blog/how-to-declutter-before-a-move-and-save-big-on-shifting-costs',
       label: 'How to declutter before a move and cut shifting costs',
     },
