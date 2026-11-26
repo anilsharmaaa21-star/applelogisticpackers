@@ -1,3 +1,4 @@
+import { howToChooseTheBestPackersAndMoversInPalampur } from './posts/how-to-choose-the-best-packers-and-movers-in-palampur';
 import { bestPackersAndMoversInPalampurGuide } from './posts/best-packers-and-movers-in-palampur-guide';
 import { packersAndMoversInKinnaurRatesAndChallenges } from './posts/packers-and-movers-in-kinnaur-rates-and-challenges';
 import { baddiIndustrialAreaEmployeeRelocationGuide } from './posts/baddi-industrial-area-employee-relocation-guide';
@@ -30,6 +31,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  howToChooseTheBestPackersAndMoversInPalampur,
   bestPackersAndMoversInPalampurGuide,
   packersAndMoversInKinnaurRatesAndChallenges,
   baddiIndustrialAreaEmployeeRelocationGuide,
