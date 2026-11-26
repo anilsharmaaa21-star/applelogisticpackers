@@ -3,6 +3,7 @@
  * Kept free of React/site imports so src/lib/site.ts can safely import it without circular dependencies.
  */
 export const ALL_BLOG_SLUGS: string[] = [
+  'packers-and-movers-in-palampur-charges-cost-factors-rates',
   'how-to-choose-the-best-packers-and-movers-in-palampur',
   'best-packers-and-movers-in-palampur-guide',
   'packers-and-movers-in-kinnaur-rates-and-challenges',
