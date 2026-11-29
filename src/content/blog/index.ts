@@ -1,3 +1,4 @@
+import { tenThingsYouMustCheckBeforeHiringInLudhiana } from './posts/10-things-you-must-check-before-hiring-in-ludhiana';
 import { packersAndMoversInPalampurChargesCostFactorsRates } from './posts/packers-and-movers-in-palampur-charges-cost-factors-rates';
 import { howToChooseTheBestPackersAndMoversInPalampur } from './posts/how-to-choose-the-best-packers-and-movers-in-palampur';
 import { bestPackersAndMoversInPalampurGuide } from './posts/best-packers-and-movers-in-palampur-guide';
@@ -32,6 +33,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  tenThingsYouMustCheckBeforeHiringInLudhiana,
   packersAndMoversInPalampurChargesCostFactorsRates,
   howToChooseTheBestPackersAndMoversInPalampur,
   bestPackersAndMoversInPalampurGuide,
