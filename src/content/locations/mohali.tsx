@@ -350,6 +350,7 @@ export const mohali: LocationContent = {
 
   reviews: ['Neha Verma', 'Ritika Saini'],
   guides: [
+    { href: '/blog/chandigarh-to-mohali-shifting-cost-for-1bhk-2bhk-and-3bhk', label: 'Chandigarh to Mohali Shifting Cost for 1BHK, 2BHK and 3BHK' },
     { href: '/students-and-pg-room-shifting-chandigarh-mohali', label: 'Students & PG Room Shifting in Chandigarh & Mohali' },
     { href: '/blog/packers-and-movers-in-mohali-pricing-process-tips', label: 'Packers and movers in Mohali: pricing, process and tips' },
     {

@@ -5,7 +5,7 @@ import { NAV, SITE } from '@/lib/site';
 import { whatsappUrl } from '@/lib/whatsapp';
 import { AppLink } from '../AppLink';
 import { CtaBand } from '../CtaBand';
-import { Faq } from '../home/Proof';
+import { Faq, Reviews } from '../home/Proof';
 import { Icon } from '../Icon';
 import { JsonLd } from '../JsonLd';
 import { formatDate } from '../LegalDoc';
@@ -50,7 +50,7 @@ export function BlogPostPage({ post: p }: { post: BlogPost }) {
             <div className="toc post-cta">
               <p className="toc-h">Get a written quote</p>
               <p>Free survey at home or on a video call, then an itemised quote with GST shown.</p>
-              <AppLink className="btn btn-y" href={`${NAV.contact}#quote`}>
+              <AppLink className="btn btn-y" href={p.defaultFrom || p.defaultTo ? '#quote' : `${NAV.contact}#quote`}>
                 Get a free quote
               </AppLink>
               <a className="btn btn-wa" href={whatsappUrl(whatsappText)} target="_blank" rel="noopener">
@@ -110,11 +110,13 @@ export function BlogPostPage({ post: p }: { post: BlogPost }) {
           </article>
 
           {/* Wide screens: the lead form rides along on the right (the left quote card hides there) */}
-          <aside className="post-rail" aria-label="Get a free quote">
-            <QuoteForm />
+          <aside className={p.defaultFrom || p.defaultTo ? 'post-rail post-rail-show' : 'post-rail'} aria-label="Get a free quote">
+            <QuoteForm defaultType={p.service.moveType} defaultFrom={p.defaultFrom} defaultTo={p.defaultTo} />
           </aside>
         </div>
       </section>
+
+      {p.reviews && p.reviews.length > 0 && <Reviews first={p.reviews} />}
 
       <Faq
         items={p.faqs}

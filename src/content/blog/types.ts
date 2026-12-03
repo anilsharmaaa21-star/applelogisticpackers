@@ -36,6 +36,11 @@ export type BlogPost = {
   sources: Source[];
   /** Service the post leads to; sets the quote form's move type. */
   service: { slug: string; moveType: MoveType };
+  /** Pre-filled origin & destination for the quote form on route-specific guides. */
+  defaultFrom?: string;
+  defaultTo?: string;
+  /** Customer reviewer names from REVIEWS to prioritize when displaying reviews. */
+  reviews?: readonly string[];
   /** Related pages on this site (services, locations and other guides). */
   related: { href: string; label: string }[];
 };

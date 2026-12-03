@@ -953,6 +953,7 @@ a.c-card:hover{border-color:transparent;box-shadow:var(--shadow)}
 
 /* Blog post: sticky lead form in a right rail on wide screens */
 .post-rail{display:none}
+.post-rail.post-rail-show{display:block;margin-top:24px}
 /* Contents list scrolls on its own when it is taller than the screen */
 @media (min-width:900px){
   .post-layout .legal-aside{max-height:calc(100vh - 130px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
@@ -960,7 +961,7 @@ a.c-card:hover{border-color:transparent;box-shadow:var(--shadow)}
 @media (min-width:1200px){
   .legal.post-layout{grid-template-columns:220px minmax(0,1fr) 340px;gap:36px}
   .post-layout .post-cta{display:none}
-  .post-rail{display:block;position:sticky;top:104px}
+  .post-rail,.post-rail.post-rail-show{display:block;position:sticky;top:104px;margin-top:0}
   .post-rail .quote{position:static;width:auto;padding:24px 22px 20px;border:1px solid var(--line)}
   .post-rail .quote h2{font-size:24px}
 }
