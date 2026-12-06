@@ -3,6 +3,7 @@
  * Kept free of React/site imports so src/lib/site.ts can safely import it without circular dependencies.
  */
 export const ALL_BLOG_SLUGS: string[] = [
+  'chandigarh-to-dharamshala-shifting-cost-and-route',
   'chandigarh-to-mohali-shifting-cost-for-1bhk-2bhk-and-3bhk',
   '10-things-you-must-check-before-hiring-in-ludhiana',
   'packers-and-movers-in-palampur-charges-cost-factors-rates',

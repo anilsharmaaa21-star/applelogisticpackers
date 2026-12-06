@@ -1,3 +1,4 @@
+import { chandigarhToDharamshalaShiftingCostAndRoute } from './posts/chandigarh-to-dharamshala-shifting-cost-and-route';
 import { chandigarhToMohaliShiftingCost1bhk2bhk3bhk } from './posts/chandigarh-to-mohali-shifting-cost-for-1bhk-2bhk-and-3bhk';
 import { tenThingsYouMustCheckBeforeHiringInLudhiana } from './posts/10-things-you-must-check-before-hiring-in-ludhiana';
 import { packersAndMoversInPalampurChargesCostFactorsRates } from './posts/packers-and-movers-in-palampur-charges-cost-factors-rates';
@@ -34,6 +35,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  chandigarhToDharamshalaShiftingCostAndRoute,
   chandigarhToMohaliShiftingCost1bhk2bhk3bhk,
   tenThingsYouMustCheckBeforeHiringInLudhiana,
   packersAndMoversInPalampurChargesCostFactorsRates,

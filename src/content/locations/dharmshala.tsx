@@ -352,6 +352,10 @@ export const dharamshala: LocationContent = {
   reviews: ['Manoj Thakur', 'Priya Malhotra'],
   guides: [
     {
+      href: '/blog/chandigarh-to-dharamshala-shifting-cost-and-route',
+      label: 'Chandigarh to Dharamshala Shifting: 2026 Cost & Route Guide',
+    },
+    {
       href: '/blog/challenges-of-moving-to-shimla-and-how-professional-packers-and-movers-solve-them',
       label: 'Challenges of a hill move: our Shimla guide',
     },
