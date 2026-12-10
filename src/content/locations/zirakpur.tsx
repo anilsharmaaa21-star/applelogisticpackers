@@ -354,6 +354,10 @@ export const zirakpur: LocationContent = {
 
   reviews: ['Sandeep Kumar', 'Priya Malhotra'],
   guides: [
+    {
+      href: '/blog/mohali-aerocity-and-zirakpur-high-rise-lift-booking-and-rwa-rules',
+      label: 'Mohali Aerocity & Zirakpur high-rise moves: lift booking and RWA rules',
+    },
     { href: '/blog/moving-from-chandigarh-to-bangalore-pune-or-delhi-ncr', label: 'Moving from Chandigarh to Bengaluru, Pune or Delhi NCR' },
     { href: '/blog/how-to-get-an-accurate-packers-and-movers-quote-in-chandigarh', label: 'How to get an accurate moving quote' },
     { href: '/blog/factors-affecting-packers-and-movers-charges', label: 'What affects packers and movers charges' },
