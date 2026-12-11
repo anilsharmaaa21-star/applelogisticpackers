@@ -63,7 +63,11 @@ export const chandigarhToDharamshalaShiftingCostAndRoute: BlogPost = {
         <AppLink href="/dharmshala">
           <strong>packers and movers in Dharamshala</strong>
         </AppLink>{' '}
-        handle the entire journey cleanly under one written quotation. Below is the complete 2026 pricing schedule, highway breakdown, upper-town shuttle logistics, car/bike transport tariff, and weatherproofing checklist.
+        handle the entire journey cleanly under one written quotation. For local Kangra valley rates too, see our complete{' '}
+        <AppLink href="/blog/packers-and-movers-in-dharamshala-rates-and-guide">
+          <strong>Packers and Movers in Dharamshala: Rates and Guide</strong>
+        </AppLink>
+        . Below is the complete 2026 pricing schedule, highway breakdown, upper-town shuttle logistics, car/bike transport tariff, and weatherproofing checklist.
       </p>
     </>
   ),
@@ -480,6 +484,7 @@ export const chandigarhToDharamshalaShiftingCostAndRoute: BlogPost = {
   defaultTo: 'Dharamshala',
   reviews: ['Manoj Thakur', 'Priya Malhotra', 'Rohit Sharma', 'Neha Verma'],
   related: [
+    { href: '/blog/packers-and-movers-in-dharamshala-rates-and-guide', label: 'Packers and Movers in Dharamshala: Rates and Guide' },
     { href: '/dharmshala', label: 'Packers and Movers in Dharamshala' },
     { href: '/', label: 'Packers and Movers in Chandigarh' },
     { href: '/palampur', label: 'Packers and Movers in Palampur' },

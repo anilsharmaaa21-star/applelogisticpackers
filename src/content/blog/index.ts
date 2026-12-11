@@ -1,3 +1,4 @@
+import { packersAndMoversInDharamshalaRatesAndGuide } from './posts/packers-and-movers-in-dharamshala-rates-and-guide';
 import { mohaliAerocityZirakpurHighRiseLiftBookingRwaRules } from './posts/mohali-aerocity-and-zirakpur-high-rise-lift-booking-and-rwa-rules';
 import { chandigarhToDharamshalaShiftingCostAndRoute } from './posts/chandigarh-to-dharamshala-shifting-cost-and-route';
 import { chandigarhToMohaliShiftingCost1bhk2bhk3bhk } from './posts/chandigarh-to-mohali-shifting-cost-for-1bhk-2bhk-and-3bhk';
@@ -36,6 +37,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  packersAndMoversInDharamshalaRatesAndGuide,
   mohaliAerocityZirakpurHighRiseLiftBookingRwaRules,
   chandigarhToDharamshalaShiftingCostAndRoute,
   chandigarhToMohaliShiftingCost1bhk2bhk3bhk,

@@ -205,7 +205,11 @@ export default function LocationsPage() {
           </div>
           <p className="block-note">
             Beyond these areas, our branch network covers {BRANCHES.join(', ')}. See all{' '}
-            <AppLink href={NAV.branches}>branches</AppLink>.
+            <AppLink href={NAV.branches}>branches</AppLink>, or read our detailed{' '}
+            <AppLink href="/blog/packers-and-movers-in-dharamshala-rates-and-guide">
+              Packers and Movers in Dharamshala: Rates and Guide
+            </AppLink>
+            .
           </p>
         </div>
       </section>
