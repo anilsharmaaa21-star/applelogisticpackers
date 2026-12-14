@@ -370,6 +370,10 @@ export const shimla: LocationContent = {
   reviews: ['Manoj Thakur', 'Priya Malhotra'],
   guides: [
     {
+      href: '/blog/packers-and-movers-in-shimla-cost-tips-and-hill-road-challenges',
+      label: 'Packers and Movers in Shimla: Cost, Tips and Hill Road Challenges',
+    },
+    {
       href: '/blog/shimla-solan-winter-house-shifting-guide',
       label: 'Winter house shifting guide to Shimla & Solan: snow, black ice & rates',
     },

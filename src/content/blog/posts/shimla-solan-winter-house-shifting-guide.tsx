@@ -528,6 +528,7 @@ export const shimlaSolanWinterHouseShiftingGuide: BlogPost = {
   ],
   service: { slug: '/house-shifting', moveType: 'House shifting' },
   related: [
+    { href: '/blog/packers-and-movers-in-shimla-cost-tips-and-hill-road-challenges', label: 'Packers and Movers in Shimla: Cost, Tips and Hill Challenges' },
     { href: '/chandigarh-to-shimla-packers-and-movers', label: 'Chandigarh to Shimla Route Page' },
     { href: '/shimla', label: 'Packers and Movers in Shimla' },
     { href: '/house-shifting', label: 'House Shifting Services' },
