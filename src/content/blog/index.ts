@@ -1,3 +1,4 @@
+import { bestPackersAndMoversJalandharChargesAndGuide } from './posts/best-packers-and-movers-jalandhar-charges-and-guide';
 import { packersAndMoversInShimlaCostTipsAndHillRoadChallenges } from './posts/packers-and-movers-in-shimla-cost-tips-and-hill-road-challenges';
 import { packersAndMoversInDharamshalaRatesAndGuide } from './posts/packers-and-movers-in-dharamshala-rates-and-guide';
 import { mohaliAerocityZirakpurHighRiseLiftBookingRwaRules } from './posts/mohali-aerocity-and-zirakpur-high-rise-lift-booking-and-rwa-rules';
@@ -38,6 +39,7 @@ import type { BlogPost } from './types';
 
 /** Posts rebuilt in this app. */
 export const BLOG_POSTS: BlogPost[] = [
+  bestPackersAndMoversJalandharChargesAndGuide,
   packersAndMoversInShimlaCostTipsAndHillRoadChallenges,
   packersAndMoversInDharamshalaRatesAndGuide,
   mohaliAerocityZirakpurHighRiseLiftBookingRwaRules,

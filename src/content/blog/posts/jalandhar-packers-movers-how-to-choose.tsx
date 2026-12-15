@@ -376,6 +376,8 @@ export const jalandharPackersMoversHowToChoose: BlogPost = {
   ],
   service: { slug: 'house-shifting', moveType: 'House shifting' },
   related: [
+    { href: '/blog/best-packers-and-movers-jalandhar-charges-and-guide', label: 'Packers and Movers in Jalandhar: Charges & NH 344A Guide' },
+    { href: '/ramgarh-jalandhar', label: 'Packers and Movers in Jalandhar & Ramgarh' },
     { href: '/house-shifting', label: 'House shifting services' },
     { href: '/office-shifting', label: 'Office and commercial shifting' },
     { href: '/car-transportation', label: 'Car transportation services' },

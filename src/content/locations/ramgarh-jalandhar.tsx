@@ -366,6 +366,7 @@ export const jalandhar: LocationContent = {
 
   reviews: ['Priya Malhotra', 'Vikas Mehta', 'Kavita Arora'],
   guides: [
+    { href: '/blog/best-packers-and-movers-jalandhar-charges-and-guide', label: 'Packers and Movers in Jalandhar: How to Choose & Charges' },
     { href: '/blog/how-to-choose-packers-and-movers-in-india', label: 'How to choose packers and movers in India' },
     { href: '/blog/car-transportation-services-between-cities-in-india', label: 'Car transport between cities in India' },
     {
