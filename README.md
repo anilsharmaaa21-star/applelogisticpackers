@@ -9,8 +9,8 @@ the two forms and the review slider ship client JavaScript.
 
 ```bash
 npm install
-npm run dev        # http://localhost:3000
-npm run build      # production build
+npm run dev        # http://localhost:3000 (Turbopack)
+npm run build      # production build (webpack, see "Deploying")
 npm run start      # serve the production build
 npm run lint
 ```
@@ -79,3 +79,8 @@ Any Node.js host works (Vercel, a VPS with `npm run start` behind Nginx, cPanel
 "Setup Node.js App", Docker). Image optimisation needs the Node server, so a static
 export isn't used. If a CDN or proxy sits in front, forward the `Accept` header so
 AVIF/WebP negotiation works. The apex domain redirects to `www` in `next.config.ts`.
+
+`npm run build` runs `next build --webpack`, not Turbopack. Some Hostinger servers
+have a glibc older than 2.29, so Next.js can't load its native SWC binary there and
+falls back to WebAssembly bindings, which Turbopack doesn't support. Webpack builds
+with the WASM bindings. Keep the flag unless every host you deploy to has glibc 2.29+.
